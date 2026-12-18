@@ -1,5 +1,5 @@
 import std.stdio;
-
+// FLL score counter
 void main() {
     char inspection;
     int inspectionpoints;
