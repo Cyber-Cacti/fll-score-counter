@@ -2,7 +2,7 @@ import std.stdio;
 
 void main() {
     char inspection;
-    int inspectionpoints
+    int inspectionpoints;
     int score1;
     int score2;
     int score3;
