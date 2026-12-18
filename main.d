@@ -1,7 +1,7 @@
 import std.stdio;
 
 void main() {
-    int inspection;
+    char inspection;
     int score1;
     int score2;
     int score3;
@@ -18,7 +18,7 @@ void main() {
     int score14;
     int score15;
     int precision;
-    write("Does your equipment meet the requirements for the inspection bonus? y/n");
+    write("Does your equipment meet the requirements for the inspection bonus? y/n ");
     readf(" %c", &inspection);
     if (inspection == 'y') {
     inspection = 20;
