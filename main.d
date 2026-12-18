@@ -2,6 +2,7 @@ import std.stdio;
 
 void main() {
     char inspection;
+    int inspectionpoints
     int score1;
     int score2;
     int score3;
@@ -21,7 +22,7 @@ void main() {
     write("Does your equipment meet the requirements for the inspection bonus? y/n ");
     readf(" %c", &inspection);
     if (inspection == 'y') {
-    inspection = 20;
+    inspectionpoints = 20;
     }
     write("Mission 1 : "); 
     readf(" %d", &score1);
@@ -84,7 +85,7 @@ void main() {
         precision = 0;
     }
     int total;
-    total = inspection + score1 + score2 + score3 + score4 + score5 +
+    total = inspectionpoints + score1 + score2 + score3 + score4 + score5 +
                 score6 + score7 + score8 + score9 + score10 +
                 score11 + score12 + score13 + score14 + score15 + precision;
 
