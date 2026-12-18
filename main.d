@@ -90,5 +90,8 @@ void main() {
                 score11 + score12 + score13 + score14 + score15 + precision;
 
     writeln("Total Score: ", total);
+    writeln("\nPress Enter to exit...");
+    readln();
+    readln();
   
 }
