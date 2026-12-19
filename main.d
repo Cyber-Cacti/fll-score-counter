@@ -21,7 +21,7 @@ void main() {
     int precision;
     write("Does your equipment meet the requirements for the inspection bonus? y/n ");
     readf(" %c", &inspection);
-    if (inspection == 'y') {
+    if (inspection == 'y' || inspection == 'Y') {
     inspectionpoints = 20;
     }
     write("Mission 1 : "); 
